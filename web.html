@@ -3,52 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <title>My First Web Page</title>
-  <style>
-    body {
-      background-color: #f0f8ff;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 40px;
-      
-    }
+    <title>Traackr-like Site</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: #333;
+        }
 
-    button {
-      background-color: green;
-      color: white;
-      border: none;
-      padding: 10px 20px;
-      border-radius: 5px;
-      cursor: pointer;
-      margin-top: 20px;
-    }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
 
-    button:hover {
-      background-color: darkblue;
-    }
-  </style>
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .nav-signin {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .sign-in {
+            background-color: #007bff;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        /* Hero Section with Background Image */
+        .hero {
+            text-align: center;
+            padding: 250px 100px;
+            background-image: 
+                linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url('https://media.istockphoto.com/id/1959118235/vector/light-speed-motion-technology-background.jpg?s=612x612&w=0&k=20&c=xtkr09pLwMbnfM-IGfRQWf583GmvWxY60qxNwcsOKx8=');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background-color: #007bff;
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .cta-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <header>
+        <a href="https://yourwebsite.com" class="logo">MyWebsite</a>
+        <div class="nav-signin">
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Project</a>
+                <a href="#">Contact</a>
+            </nav>
+            <a href="#" class="sign-in">Sign In</a>
+        </div>
+    </header>
 
-  <h1>Welcome to My Website</h1>
-  <h2>About Me</h2>
-  <p>Hello! This is my first webpage using HTML, CSS, and JavaScript.</p>
-
-  <h2>My Favorite Site</h2>
-  <p>Click the link below to visit:</p>
-  <a href="https://www.google.com" target="_blank">Visit Google</a>
-
-  <br><br>
-  <button onclick="changeText()">Click Me!</button>
-  <p id="message">This text will change when you click the button.</p>
-
-  <script>
-    function changeText() {
-      document.getElementById("message").innerHTML = "You clicked the button! 🎉";
-    }
-  </script>
-   
+    <section class="hero">
+        <h1>Welcome</h1>
+        <p>Hello Good Day! I'm Christian your programmer, you want to know more about me? Then you must click the button now!</p>
+        <a href="site.html" class="cta-button">Click Here</a>
+    </section>
 </body>
 </html>
-  
